@@ -223,7 +223,10 @@ theorem extremal_kerr_horizon_local_vacuum_nonuniqueness
         exact hBs0_pos (z 1) (abs_lt.mp hz_bs) (stereoY b (z 2) (z 3))
           (ExtremalKerrHorizonNonuniquenessImpl.BlackHoleUniqueness.stereoY_mem_Ioo_neg_two_two
             b (z 2) (z 3))
-      have hef :=
+      have hef : pullbackSym2_4 (efExtremalKerrCoordMap4 a₀)
+          (standardIngoingEFExtremalKerrMetric4 a₀) (stereoToCylX4 b z) =
+          ExtremalKerrHorizonNonuniquenessImpl.BlackHoleUniqueness.distortedExtremalKerrMetric4
+            a₀ 2 (fun _ => 0) (stereoToCylX4 b z) :=
         ExtremalKerrHorizonNonuniquenessImpl.BlackHoleUniqueness.extremalKerrMetric4_eq_pullback_standardIngoingEF
           hmem
       have hpb : pullbackSym2_4 (stereoToCylX4 b)
@@ -232,8 +235,7 @@ theorem extremal_kerr_horizon_local_vacuum_nonuniqueness
           pullbackSym2_4 (stereoToCylX4 b)
             (ExtremalKerrHorizonNonuniquenessImpl.BlackHoleUniqueness.distortedExtremalKerrMetric4
               a₀ 2 (fun _ => 0)) z := by
-        unfold pullbackSym2_4
-        change (jacobianMat4 (stereoToCylX4 b) z).transpose *
+        show (jacobianMat4 (stereoToCylX4 b) z).transpose *
             (pullbackSym2_4 (efExtremalKerrCoordMap4 a₀)
               (standardIngoingEFExtremalKerrMetric4 a₀) (stereoToCylX4 b z)) *
             jacobianMat4 (stereoToCylX4 b) z = _
@@ -256,7 +258,10 @@ theorem extremal_kerr_horizon_local_vacuum_nonuniqueness
         exact hBs0_pos (z 1) (abs_lt.mp hz_bs) (stereoY b (z 2) (z 3))
           (ExtremalKerrHorizonNonuniquenessImpl.BlackHoleUniqueness.stereoY_mem_Ioo_neg_two_two
             b (z 2) (z 3))
-      have hef :=
+      have hef : pullbackSym2_4 (efExtremalKerrCoordMap4 a₀)
+          (standardIngoingEFExtremalKerrMetric4 a₀) (stereoToCylY4 b z) =
+          ExtremalKerrHorizonNonuniquenessImpl.BlackHoleUniqueness.distortedExtremalKerrMetric4
+            a₀ 2 (fun _ => 0) (stereoToCylY4 b z) :=
         ExtremalKerrHorizonNonuniquenessImpl.BlackHoleUniqueness.extremalKerrMetric4_eq_pullback_standardIngoingEF
           hmem
       have hpb : pullbackSym2_4 (stereoToCylY4 b)
@@ -265,8 +270,7 @@ theorem extremal_kerr_horizon_local_vacuum_nonuniqueness
           pullbackSym2_4 (stereoToCylY4 b)
             (ExtremalKerrHorizonNonuniquenessImpl.BlackHoleUniqueness.distortedExtremalKerrMetric4
               a₀ 2 (fun _ => 0)) z := by
-        unfold pullbackSym2_4
-        change (jacobianMat4 (stereoToCylY4 b) z).transpose *
+        show (jacobianMat4 (stereoToCylY4 b) z).transpose *
             (pullbackSym2_4 (efExtremalKerrCoordMap4 a₀)
               (standardIngoingEFExtremalKerrMetric4 a₀) (stereoToCylY4 b z)) *
             jacobianMat4 (stereoToCylY4 b) z = _
@@ -286,7 +290,7 @@ theorem extremal_kerr_horizon_local_vacuum_nonuniqueness
   · intro p₁ p₂ hpne b₁ b₂ m hm z₀ hz₀ U₁ U₂ hz₀_mem hU₁ hU₂ ψ hiso
     have hne_i : ∃ i : Fin d, p₁ i ≠ p₂ i := by
       by_contra hall
-      push_neg at hall
+      push Not at hall
       exact hpne (funext hall)
     obtain ⟨i, hi⟩ := hne_i
     let n₀ : ℕ := 2 * (k + 2 + i.1)
