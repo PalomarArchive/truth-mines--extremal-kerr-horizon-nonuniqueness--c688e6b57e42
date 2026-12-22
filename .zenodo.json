@@ -1,0 +1,94 @@
+{
+  "title": "Local Non-Uniqueness and Finite-Jet Non-Determination of 4D Pure-Vacuum Spacetimes Containing an Extremal Kerr Killing Horizon (Lean 4)",
+  "description": "Standalone Lean 4.35.0 formalization over Mathlib proving that for every extremal Kerr rotation scale a_0 > 0, jet order k, and dimension d, there exists a d-parameter family of smooth two-sided 4D pure-vacuum (Ric = 0, Lambda = 0) spacetimes on two-chart stereographic polar collars covering R x (-r_*(p), r_*(p)) x S^2 that contain an extremal Kerr degenerate Killing horizon, match textbook extremal Kerr in all C^k 4D spacetime metric jets across S^2, and are pairwise locally C^m-non-isometric (2 <= m <= infinity, unmarked, oriented or unoriented) around every horizon point of S^2.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Tanaka, Toru",
+      "orcid": "0009-0000-1892-9641"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "general relativity",
+    "black hole uniqueness",
+    "extremal Kerr",
+    "degenerate Killing horizon",
+    "Einstein vacuum equations",
+    "finite-jet determination"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s10714-026-03584-5",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.11495",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s11005-023-01761-0",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4310/jdg/1766434274",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1088/0264-9381/33/7/075015",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1088/1361-6382/ae3046",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.03766",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0894-0347-2012-00754-1",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1215/S0012-7094-70-03789-0",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRev.167.1175",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0375-9601(84)90134-8",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0375-9601(97)00227-2",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevD.57.3382",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1088/1475-7516/2015/12/009",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
